@@ -1,4 +1,4 @@
-# General
+### General
 
 Welcome to the FinnPos wiki!
 
@@ -8,7 +8,7 @@ FinnPos can be used both with and without a morphological analyzer. The FinnPos 
 
 For advice on installation and system requirements, see [Build and Install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install).
 
-# Utilities
+### Utilities
 
 FinnPos includes the following utilities:
 

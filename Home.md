@@ -6,8 +6,6 @@ FinnPos is an open-source statistical morphological tagging and lemmatization to
 
 FinnPos can be used both with and without a morphological analyzer. The FinnPos source includes training data for `ftb-label` which is a morphological tagger and lemmatizer for Finnish utilizing the Finnish open-source morphological analyzer [OMorFi](https://code.google.com/p/omorfi/). `ftb-label` is trained using the [FinnTreeBank 1 corpus](http://www.ling.helsinki.fi/kieliteknologia/tutkimus/treebank/index.shtml). For information on building and using `ftb-label`, see [FinnTreeBank tagger](https://github.com/mpsilfve/FinnPos/wiki/FinnTreeBank-tagger).
 
-Installation
-
 For advice on installation and system requirements, see [Build and Install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install).
 
 # Utilities

@@ -1,6 +1,6 @@
 ### Requirements
 
-Installation should be straightforward on a Debian based Linux distribution, such as Ubuntu or Linux Mint (tested in Ubuntu 12.04.5 LTS), or Mac OS X.
+Installation is straightforward on a Debian based Linux distribution, such as Ubuntu or Linux Mint (tested in Ubuntu 12.04.5 LTS), or Mac OS X. There are very few requirements, so installation should be fairly easy on other systems as well, e.g. Windows or RedHat Linux.
  
 You need a C++ compiler (tested with Ubuntu clang version 3.0-6ubuntu3). Compatible versions of `clang++` and `g++` should work out of the box.
 
@@ -14,17 +14,17 @@ If you want to use `g++` instead of `clang++`, change the line
 
 in `FinnPos/src/tagger/Makefile` into
 
-`CXX=g++`.
+`CXX=g++`
 
-In the directory `FinnPos` run
+In the directory `FinnPos`, run
 
 `make`
 
-By default, FinnPos utilities are installed in `/usr/local/bin` and FinnPos models in `/usr/local/share`. If you are happy with these default directories, install by running 
+By default, FinnPos utilities are installed in `/usr/local/bin` and FinnPos models in `/usr/local/share/finnpos`. If you are happy with these default directories, install by running 
 
 `sudo make install`
 
-in the directory `FinnPos`. If you would rather install under another directory (and not `/usr/local`) install by running 
+in the directory `FinnPos`. If you would rather install under another directory, instead of `/usr/local`, install by running 
 
 `sudo make install -e path_to_directory`
 

@@ -8,5 +8,5 @@ The utilities `finnpos-train` and `finnpos-label` read and write input sentences
 
 E.g. 
 
-`dog        WORD=dogs PREV_WORD=the        dog        NN        _"
+`dog        WORD=dogs PREV_WORD=the        dog        NN        _`
 

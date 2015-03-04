@@ -2,7 +2,7 @@
 
 Welcome to the FinnPos wiki!
 
-FinnPos is an open-source morphological tagging and lemmatization toolkit for Finnish and other morphologically rich languages. It is a data driven morphological tagger based on the CRF framework.
+FinnPos is an open-source statistical morphological tagging and lemmatization toolkit for Finnish and other morphologically rich languages. It is based on the CRF framework.
 
 FinnPos can be used both with and without a morphological analyzer. The FinnPos source includes training data for `ftb-label` which is a morphological tagger and lemmatizer for Finnish utilizing the Finnish open-source morphological analyzer [OMorFi](https://code.google.com/p/omorfi/). `ftb-label` is trained using the [FinnTreeBank 1 corpus](http://www.ling.helsinki.fi/kieliteknologia/tutkimus/treebank/index.shtml). For information on building and using `ftb-label`, see [FinnTreeBank tagger](https://github.com/mpsilfve/FinnPos/wiki/FinnTreeBank-tagger).
 

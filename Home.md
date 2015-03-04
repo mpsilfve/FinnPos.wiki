@@ -8,7 +8,7 @@ FinnPos can be used both with and without a morphological analyzer. The FinnPos 
 
 Installation
 
-For advice on installation and system requirements, see [Requirements](https://github.com/mpsilfve/FinnPos/wiki/Requirements) and [Build and Install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install).
+For advice on installation and system requirements, see [Build and Install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install).
 
 # Utilities
 

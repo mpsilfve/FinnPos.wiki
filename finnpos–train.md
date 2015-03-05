@@ -37,7 +37,9 @@ Valid attributes and their possible values:
 * `delta`. Unimplemented.
 * `sigma`. Unimplemented.
 
-Example:<code><pre>
+Example
+
+<code><pre>
 \# Config file for FinnTreeBank tagger.
 guess_mass=0.999
 beam_mass=0.999

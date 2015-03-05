@@ -40,10 +40,8 @@ Valid attributes and their possible values:
 Example:
 <code><pre>
 \# Config file for FinnTreeBank tagger.
-
 guess_mass=0.999
 beam_mass=0.999
 max_train_passes=3
 max_lemmatizer_passes=7
-
-<pre></code>
+</pre></code>

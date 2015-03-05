@@ -1,0 +1,13 @@
+### Usage
+
+`cat data_file | finnpos-label model`
+
+### Purpose
+
+Use a FinnPos model for morphological tagging and lemmatization of data.
+
+The data_file needs to conform to the [FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats)
+
+### Specifics
+
+If the label field of an input word is non-empty, that is it contains a number of candidate morphological labels separated by spaces, the tagger will disambiguate between the candidates provided. 

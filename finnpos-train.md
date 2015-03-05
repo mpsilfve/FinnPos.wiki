@@ -16,8 +16,8 @@ Additionally config files may contain empty lines and comment lines prefixed wit
  
 Example:
 
-<code>
+<code><pre>
 foo
 bar
 baz
-</code>
+<pre></code>

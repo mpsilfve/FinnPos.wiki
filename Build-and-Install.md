@@ -6,6 +6,14 @@ You need a C++ compiler (tested with Ubuntu clang version 3.0-6ubuntu3). Compati
 
 You also need a Python 3 interpreter (tested with Python 3.2.3).
 
+Finally, you need `git` for cloning the FinnPos repository.
+
+### Getting the source code
+
+You first need to clone the FinnPos repository
+
+`git clone https://github.com/mpsilfve/FinnPos`
+
 ### Building and installing FinnPos
 
 If you want to use `g++` instead of `clang++`, change the line

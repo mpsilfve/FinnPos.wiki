@@ -1,10 +1,10 @@
-### Purpose 
-
-Train your own morphological taggers and lemmatizers.
-
 ### Usage
 
 `finnpos-train config_file train_file dev_file model_output_file`
+
+### Description 
+
+Train your own morphological taggers and lemmatizers.
 
 `config_file` - Used to control the properties of the tagger. Its format is specified below.
 

@@ -22,18 +22,6 @@ Every line in the config file has to contain a valid attribute name and its valu
 
 Additionally config files may contain empty lines and comment lines prefixed with "#".
  
-Example:
-<code><pre>
-# Config file for FinnTreeBank tagger.
-
-guess_mass=0.999
-beam_mass=0.999
-max_train_passes=3
-max_lemmatizer_passes=7
-
-<pre></code>
-
-
 Valid attributes and their possible values:
 
 * `estimator`. The estimator used to train the CRF model. Currently, only the value `AVG_PERC` (averaged perceptron) is supported.
@@ -48,3 +36,14 @@ Valid attributes and their possible values:
 * `regularization`. Unimplemented.
 * `delta`. Unimplemented.
 * `sigma`. Unimplemented.
+
+Example:
+<code><pre>
+# Config file for FinnTreeBank tagger.
+
+guess_mass=0.999
+beam_mass=0.999
+max_train_passes=3
+max_lemmatizer_passes=7
+
+<pre></code>

@@ -14,8 +14,8 @@ FinnPos includes the following utilities:
 
 [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/Home/finnpos–train) -- A utility for training your own models (see [Training your own models](https://github.com/mpsilfve/FinnPos/wiki/Training-your-own-models)).
 
-`finnpos-label` -- A utility for morphological tagging of text using an existing model (see [Tagging and lemmatization](https://github.com/mpsilfve/FinnPos/wiki/Tagging-and-Lemmatization)).
+[`finnpos-label`](https://github.com/mpsilfve/FinnPos/wiki/Home/finnpos–label) -- A utility for morphological tagging of text using an existing model (see [Tagging and lemmatization](https://github.com/mpsilfve/FinnPos/wiki/Tagging-and-Lemmatization)).
 
-`finnpos-eval` -- A utility for comparing a gold standard and tagged corpus (see [Tagging and lemmatization](https://github.com/mpsilfve/FinnPos/wiki/Tagging-and-Lemmatization)).
+[`finnpos-eval`](https://github.com/mpsilfve/FinnPos/wiki/Home/finnpos–eval) -- A utility for comparing a gold standard and tagged corpus (see [Tagging and lemmatization](https://github.com/mpsilfve/FinnPos/wiki/Tagging-and-Lemmatization)).
 
-`finnpos-ratna-feats.py` -- A feature extraction script which extracts a pre-defined set of features (see [Feature extraction](https://github.com/mpsilfve/FinnPos/wiki/Feature-extraction)).
+[`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/Home/finnpos–ratna–feats.py) -- A feature extraction script which extracts a pre-defined set of features (see [Feature extraction](https://github.com/mpsilfve/FinnPos/wiki/Feature-extraction)).

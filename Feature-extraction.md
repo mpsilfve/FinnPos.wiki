@@ -23,7 +23,7 @@ cat
 meows
 .
 
-$ cat input | ./mini-feat-extractor.py frequent_word_list 
+$ cat input | ./mini-feat-extractor.py
 The    WORD=The LC_WORD=the       _    _    _
 dog    WORD=dog LC_WORD=dog       _    _    _
 barks  WORD=barks LC_WORD=barks   _    _    _
@@ -50,7 +50,7 @@ cat    cat    NN
 meows  meow   VBZ
 .      .      .
 
-$ cat input | ./mini-feat-extractor.py frequent_word_list 
+$ cat input | ./mini-feat-extractor.py
 The    WORD=The LC_WORD=the      the   DT    _
 dog    WORD=dog LC_WORD=dog      dog   NN    _
 barks  WORD=barks LC_WORD=barks  bark  VBZ   _

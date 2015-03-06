@@ -8,7 +8,9 @@ If you want to define a custom feature extraction script, it may be a good to ma
 
 The output of all feature extractors should conform to [the FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats). 
 
-Training data and development data needs to contain unique lemmas and morphological labels for each word. Example
+### Feature extraction for tagger input
+
+The output of a feature extraction script for test data may have empty label and lemma fields. If the label field is not empty (i.e. '_') but instead contains a number of label candidates separated by spaces, [`finnpos-label`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–label) will use the tagger model to disambiguate between the candidates. 
 
 <pre>$ cat input
 The
@@ -21,15 +23,41 @@ cat
 meows
 .
 
-$ cat input | ./mini-feats.py frequent_word_list 
-./mini-feats.py: Reading from STDIN. Writing to STDOUT.
-The	WORD=The LC_WORD=the	_	_	_
-dog	WORD=dog LC_WORD=dog	_	_	_
-barks	WORD=barks LC_WORD=barks	_	_	_
-.	WORD=. LC_WORD=.	_	_	_
+$ cat input | ./mini-feat-extractor.py frequent_word_list 
+The    WORD=The LC_WORD=the    _    _    _
+dog    WORD=dog LC_WORD=dog    _    _    _
+barks    WORD=barks LC_WORD=barks    _    _    _
+.    WORD=. LC_WORD=.    _    _    _
 
-The	WORD=The LC_WORD=the	_	_	_
-cat	WORD=cat LC_WORD=cat	_	_	_
-meows	WORD=meows LC_WORD=meows	_	_	_
-.	WORD=. LC_WORD=.	_	_	_
+The    WORD=The LC_WORD=the    _    _    _
+cat    WORD=cat LC_WORD=cat    _    _    _
+meows    WORD=meows LC_WORD=meows    _    _    _
+.    WORD=. LC_WORD=.    _    _    _
+</pre>
+
+### Feature extraction for training and development data
+
+Training and development data for [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–train) has to contain unique lemmas and labels for each word form.
+
+<pre>$ cat input
+The	the	DT
+dog	dog	NN
+barks	bark	VBZ
+.	.	.
+
+The	the	DT
+cat	cat	NN
+meows	meow	VBZ
+.	.	.
+
+$ cat input | ./mini-feat-extractor.py frequent_word_list 
+The    WORD=The LC_WORD=the    the    DT    _
+dog    WORD=dog LC_WORD=dog    dog    NN    _
+barks    WORD=barks LC_WORD=barks    bark    VBZ    _
+.    WORD=. LC_WORD=.    .    .    _
+
+The    WORD=The LC_WORD=the    the    DT    _
+cat    WORD=cat LC_WORD=cat    cat    NN    _
+meows    WORD=meows LC_WORD=meows    meow    VBZ    _
+.    WORD=. LC_WORD=.    .    .    _
 </pre>

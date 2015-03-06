@@ -14,7 +14,7 @@ If a model is provided, `finnpos-eval` can provide statistics separately for in-
 
 ### Examples
 
-<code><pre>$ finnpos-eval ftb.test.sys ftb.test.gold ftb.model
+<pre>$ finnpos-eval ftb.test.sys ftb.test.gold ftb.model
 Comparing ftb.test.sys and ftb.test.gold (gold standard).
 Label accuracy for all words: 0.932939
 Label accuracy for IV words:  0.970814
@@ -22,9 +22,9 @@ Label accuracy for OOV words: 0.787924
 Lemma accuracy for all words: 0.902333
 Lemma accuracy for IV words:  0.989879
 Lemma accuracy for OOV words: 0.567137
-</pre></code>
+</pre>
 
-<code><pre>$ finnpos-eval ftb.test.sys ftb.test.gold
+<pre>$ finnpos-eval ftb.test.sys ftb.test.gold
 Comparing ftb.test.sys and ftb.test.gold (gold standard).
 Label accuracy for all words: 0.932939
 Label accuracy for IV words:  -1
@@ -33,4 +33,4 @@ Lemma accuracy for all words: 0.902333
 Lemma accuracy for IV words:  -1
 Lemma accuracy for OOV words: -1
 -1 denotes unknown value.
-</pre></code>
+</pre>

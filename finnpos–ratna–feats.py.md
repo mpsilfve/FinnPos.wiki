@@ -42,7 +42,7 @@ If `input_file` contains lines with five fields, the fields denote word form, fe
 
 <pre>
 The    _             the    DT    _
-dog    IS_ANMAL      dog    NN    _
+dog    IS_AINMAL     dog    NN    _
 barks  ANIMAL_SOUND  bark   VBZ   _
 .      _             .      .     _
 

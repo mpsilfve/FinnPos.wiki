@@ -28,7 +28,7 @@ Additionally config files may contain empty lines and comment lines prefixed wit
 Valid attributes and their possible values:
 
 * `estimator`. The estimator used to train the CRF model. Currently, only the value `AVG_PERC` (averaged perceptron) is supported. Default `AVG_PERC`.
-* `inference`. The inference criterion. Currently, only the value `MAP` (maximum a postriori assignment) is supported. Default `ML`.
+* `inference`. The inference criterion. Currently, only the value `MAP` (maximum a postriori assignment) is supported. Default `MAP`.
 * `suffix_length`. The maximal suffix length used in feature extraction during lemmatization. Its values should be a positive integer. Default `10`.
 * `degree`. The degree of structured features used by the tagger. Currently, the only value supported is 2. Default `2`.
 * `max_train_passes`. The maximal number of training passes during estimation of tagger parameters. The values should be a non-negative integer. Default `50`.

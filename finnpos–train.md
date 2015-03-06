@@ -12,7 +12,8 @@ Train your own morphological taggers and lemmatizers.
 
 `dev_file` - Used for early stopping of the training procedure. 
 
-The training file and development file need to conform the the [FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats).
+The training file and development file need to conform the the [FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats) and you need to do feature extractin before training. If you do not want to write your own feature extraction script, you can use [`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py)
+
 
 ### Config file format
 
@@ -39,14 +40,59 @@ Valid attributes and their possible values:
 
 ### Example
 
-The configuration file `FinnPos/data/ftb/omorfi_config`<code><pre>
+A configuration file<code><pre>
 \# Config file for FinnTreeBank tagger.
 guess_mass=0.999
 beam_mass=0.999
 max_train_passes=3
 max_lemmatizer_passes=7</pre></code>
 
-Training the model `ftb.omorfi.model`
-
-<code><pre>
+Training a model <code><pre>$ finnpos-train config train_data dev_data model
+Reading training data.
+Training label guesser.
+Reading development data.
+Setting label guesses.
+Estimating lemmatizer parameters.
+  Train pass 1:
+    Dev acc: 96.7268%
+  Train pass 2:
+    Dev acc: 97.2469%
+  Train pass 3:
+    Dev acc: 97.3336%
+  Train pass 4:
+    Dev acc: 97.4409%
+  Train pass 5:
+    Dev acc: 97.4574%
+  Train pass 6:
+    Dev acc: 97.4656%
+  Train pass 7:
+    Dev acc: 97.4739%
+  Train pass 8:
+    Dev acc: 97.4533%
+  Train pass 9:
+    Dev acc: 97.4615%
+  Train pass 10:
+    Dev acc: 97.4698%
+  Final dev acc: 97.4739%
+Estimating tagger parameters.
+  Train pass 1
+15296 of 15296
+    Dev acc: 92.1768%
+  Train pass 2
+15296 of 15296
+    Dev acc: 92.5689%
+  Train pass 3
+15296 of 15296
+    Dev acc: 92.5991%
+  Train pass 4
+15296 of 15296
+    Dev acc: 92.4724%
+  Train pass 5
+15296 of 15296
+    Dev acc: 92.4121%
+  Train pass 6
+15296 of 15296
+    Dev acc: 92.4121%
+  Final dev acc: 92.5991%
+Storing model.
 </code></pre>

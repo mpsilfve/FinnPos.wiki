@@ -26,24 +26,28 @@ meows
 </pre>
 
 If `input_file` contains lines with three fields, the fields denote word form, lemma and label respectively
-<pre>The	the	DT
-dog	dog	NN
-barks	bark	VBZ
-.	.	.
+<pre>
+The    the    DT
+dog    dog    NN
+barks  bark   VBZ
+.      .      .
 
-The	the	DT
-cat	cat	NN
-meows	meow	VBZ
-.	.	.</pre>
+The    the    DT
+cat    cat    NN
+meows  meow   VBZ
+.      .      .
+</pre>
 
 If `input_file` contains lines with five fields, the fields denote word form, features, lemma, label(s) and annotations. `finnpos-ratna-feats.py` preserves the features in the input file and adds its own features. All other fields are preserved.
 
-<pre>The	_	the	DT
-dog	IS_ANMAL	dog	NN
-barks	ANIMAL_SOUND	bark	VBZ
-.	_	.	.
+<pre>
+The    _             the    DT    _
+dog    IS_ANMAL      dog    NN    _
+barks  ANIMAL_SOUND  bark   VBZ   _
+.      _             .      .     _
 
-The	_	the	DT
-cat	IS_ANIMAL	cat	NN
-meows	ANIMAL_SOUND	meow	VBZ
-.	.	.</pre>
+The    _             the    DT    _
+cat    IS_ANIMAL     cat    NN    _
+meows  ANIMAL_SOUND  meow   VBZ   _
+.      _             .      .     _
+</pre>

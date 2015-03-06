@@ -10,7 +10,7 @@ The output of all feature extractors should conform to [the FinnPos data format]
 
 Training data and development data needs to contain unique lemmas and morphological labels for each word. Example
 
-<code><pre>$ cat input
+<pre>$ cat input
 The
 dog
 barks
@@ -19,7 +19,7 @@ barks
 The
 cat
 meows
-</pre></code><code><pre>$ cat input | ./mini-feats.py frequent_word_list 
+</pre><code><pre>$ cat input | ./mini-feats.py frequent_word_list 
 ./mini-feats.py: Reading from STDIN. Writing to STDOUT.
 The	WORD=The LC_WORD=the	_	_	_
 dog	WORD=dog LC_WORD=dog	_	_	_

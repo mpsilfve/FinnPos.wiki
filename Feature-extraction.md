@@ -40,15 +40,15 @@ meows  WORD=meows LC_WORD=meows   _    _    _
 Training and development data for [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–train) has to contain unique lemmas and labels for each word form.
 
 <pre>$ cat input
-The	the	DT
-dog	dog	NN
-barks	bark	VBZ
-.	.	.
+The    the    DT
+dog    dog    NN
+barks  bark   VBZ
+.      .      .
 
-The	the	DT
-cat	cat	NN
-meows	meow	VBZ
-.	.	.
+The    the    DT
+cat    cat    NN
+meows  meow   VBZ
+.      .      .
 
 $ cat input | ./mini-feat-extractor.py frequent_word_list 
 The    WORD=The LC_WORD=the      the   DT    _

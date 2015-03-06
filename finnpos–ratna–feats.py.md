@@ -8,7 +8,7 @@ Extract features from tagger input and training and development data.
 
 ### Notes
 
-`frequent_word_forms` - A list of frequent word forms in the training file (for example all words occurring more than 10 times).
+`frequent_word_forms` - A list of frequent word forms in the training file (for example all words occurring more than 10 times). One word per line.
 
 The file `input_data` may consist of lines with one, three or five tab separated fields. Sentences should be separated by empty lines.
 

@@ -12,7 +12,7 @@ Train your own morphological taggers and lemmatizers.
 
 `dev_file` - Used for early stopping of the training procedure. 
 
-The training file and development file need to conform the the [FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats) and you need to do feature extractin before training. If you do not want to write your own feature extraction script, you can use [`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py)
+The training file and development file need to conform the the [FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats) and you need to do feature extractin before training. If you do not want to write your own feature extraction script, you can use [`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py).
 
 
 ### Config file format

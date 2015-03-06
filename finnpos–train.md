@@ -37,12 +37,18 @@ Valid attributes and their possible values:
 * `delta`. Unimplemented.
 * `sigma`. Unimplemented.
 
-Example
+### Example
+
+The configuration file `FinnPos/data/ftb/omorfi_config`
 
 <code><pre>
 \# Config file for FinnTreeBank tagger.
 guess_mass=0.999
 beam_mass=0.999
 max_train_passes=3
-max_lemmatizer_passes=7
-</pre></code>
+max_lemmatizer_passes=7</pre></code>
+
+Training the model `ftb.omorfi.model`
+
+<code><pre>
+</code></pre>

@@ -10,4 +10,4 @@ The data_file needs to conform to the [FinnPos data format](https://github.com/m
 
 ### Specifics
 
-If the label field of an input word is non-empty, that is it contains a number of candidate morphological labels separated by spaces, the tagger will disambiguate between the candidates provided. 
+If the label field of an input word is non-empty, but instead contains a number of candidate morphological labels separated by spaces, the tagger will disambiguate between the candidates provided. 

@@ -38,7 +38,7 @@ meows  meow   VBZ
 .      .      .
 </pre>
 
-If `input_file` contains lines with five fields, the fields denote word form, features, lemma, label(s) and annotations and the fiel should conform the [the FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-format). `finnpos-ratna-feats.py` preserves the features in the input file and adds its own features. All other fields are preserved.
+If `input_file` contains lines with five fields, the fields denote word form, features, lemma, label(s) and annotations and the file should conform the [the FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-format). `finnpos-ratna-feats.py` preserves the features in the input file and adds its own features. All other fields are preserved.
 
 <pre>
 The    _             the    DT    _

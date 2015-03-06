@@ -24,15 +24,15 @@ meows
 .
 
 $ cat input | ./mini-feat-extractor.py frequent_word_list 
-The    WORD=The LC_WORD=the    _    _    _
-dog    WORD=dog LC_WORD=dog    _    _    _
-barks    WORD=barks LC_WORD=barks    _    _    _
-.    WORD=. LC_WORD=.    _    _    _
+The    WORD=The LC_WORD=the       _    _    _
+dog    WORD=dog LC_WORD=dog       _    _    _
+barks  WORD=barks LC_WORD=barks   _    _    _
+.      WORD=. LC_WORD=.           _    _    _
 
-The    WORD=The LC_WORD=the    _    _    _
-cat    WORD=cat LC_WORD=cat    _    _    _
-meows    WORD=meows LC_WORD=meows    _    _    _
-.    WORD=. LC_WORD=.    _    _    _
+The    WORD=The LC_WORD=the       _    _    _
+cat    WORD=cat LC_WORD=cat       _    _    _
+meows  WORD=meows LC_WORD=meows   _    _    _
+.      WORD=. LC_WORD=.           _    _    _
 </pre>
 
 ### Feature extraction for training and development data
@@ -51,13 +51,13 @@ meows	meow	VBZ
 .	.	.
 
 $ cat input | ./mini-feat-extractor.py frequent_word_list 
-The    WORD=The LC_WORD=the    the    DT    _
-dog    WORD=dog LC_WORD=dog    dog    NN    _
-barks    WORD=barks LC_WORD=barks    bark    VBZ    _
-.    WORD=. LC_WORD=.    .    .    _
+The    WORD=The LC_WORD=the      the   DT    _
+dog    WORD=dog LC_WORD=dog      dog   NN    _
+barks  WORD=barks LC_WORD=barks  bark  VBZ   _
+.      WORD=. LC_WORD=.          .    .      _
 
-The    WORD=The LC_WORD=the    the    DT    _
-cat    WORD=cat LC_WORD=cat    cat    NN    _
-meows    WORD=meows LC_WORD=meows    meow    VBZ    _
-.    WORD=. LC_WORD=.    .    .    _
+The    WORD=The LC_WORD=the      the   DT    _
+cat    WORD=cat LC_WORD=cat      cat   NN    _
+meows  WORD=meows LC_WORD=meows  meow  VBZ   _
+.      WORD=. LC_WORD=.          .     .     _
 </pre>

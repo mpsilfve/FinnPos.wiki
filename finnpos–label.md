@@ -14,7 +14,7 @@ If the label field of an input word is non-empty, but instead contains a number 
 
 ### Example
 
-<code><pre>$ cat test_data.in | finnpos-label model > test_data.sys
+<pre>$ cat test_data.in | finnpos-label model > test_data.sys
 finnpos-label: Loading tagger.
 finnpos-label: Reading from STDIN. Writing to STDOUT.
-</pre></code>
+</pre>

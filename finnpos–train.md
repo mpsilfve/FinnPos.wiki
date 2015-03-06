@@ -42,14 +42,18 @@ Valid attributes and their possible values:
 
 ### Example
 
-A configuration file<code><pre>
-\# Config file for FinnTreeBank tagger.
+A configuration file
+<pre>
+# Config file for FinnTreeBank tagger.
 guess_mass=0.999
 beam_mass=0.999
 max_train_passes=3
-max_lemmatizer_passes=7</pre></code>
+max_lemmatizer_passes=7
+</pre>
 
-Training a model <code><pre>$ finnpos-train config train_data dev_data model
+Training a model 
+<pre>
+$ finnpos-train config train_data dev_data model
 Reading training data.
 Training label guesser.
 Reading development data.
@@ -97,4 +101,4 @@ Estimating tagger parameters.
     Dev acc: 92.4121%
   Final dev acc: 92.5991%
 Storing model.
-</code></pre>
+</pre>

@@ -39,9 +39,7 @@ Valid attributes and their possible values:
 
 ### Example
 
-The configuration file `FinnPos/data/ftb/omorfi_config`
-
-<code><pre>
+The configuration file `FinnPos/data/ftb/omorfi_config`<code><pre>
 \# Config file for FinnTreeBank tagger.
 guess_mass=0.999
 beam_mass=0.999

@@ -16,4 +16,4 @@ When using a file as training or development file for `finnpos-train`, the lemma
 
 If the label field is non-empty in the input for `finnpos-label`, the tagger will disambiguate between the candidate provided.
 
-Both input files for `finnpos-eval` need to have unique lemmas and labels for each word.
+Both input files for [`finnpos-eval`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–eval) need to have unique lemmas and labels for each word.

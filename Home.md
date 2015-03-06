@@ -12,7 +12,7 @@ For advice on installation and system requirements, see [Build and Install](http
 
 FinnPos includes the following utilities:
 
-`finnpos-train` -- A utility for training your own models (see [Training your own models](https://github.com/mpsilfve/FinnPos/wiki/Training-your-own-models)).
+[`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/Home/finnpos–train) -- A utility for training your own models (see [Training your own models](https://github.com/mpsilfve/FinnPos/wiki/Training-your-own-models)).
 
 `finnpos-label` -- A utility for morphological tagging of text using an existing model (see [Tagging and lemmatization](https://github.com/mpsilfve/FinnPos/wiki/Tagging-and-Lemmatization)).
 

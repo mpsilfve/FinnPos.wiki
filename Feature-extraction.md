@@ -19,7 +19,9 @@ barks
 The
 cat
 meows
-</pre><code><pre>$ cat input | ./mini-feats.py frequent_word_list 
+.
+
+$ cat input | ./mini-feats.py frequent_word_list 
 ./mini-feats.py: Reading from STDIN. Writing to STDOUT.
 The	WORD=The LC_WORD=the	_	_	_
 dog	WORD=dog LC_WORD=dog	_	_	_
@@ -30,4 +32,4 @@ The	WORD=The LC_WORD=the	_	_	_
 cat	WORD=cat LC_WORD=cat	_	_	_
 meows	WORD=meows LC_WORD=meows	_	_	_
 .	WORD=. LC_WORD=.	_	_	_
-</pre></code>
+</pre>

@@ -34,7 +34,7 @@ By default, FinnPos utilities are installed in `/usr/local/bin` and FinnPos mode
 
 in the directory `FinnPos`. If you would rather install under another directory, run 
 
-`sudo make install -e path_to_directory`
+`sudo make install -e INSTALL_DIR=path_to_directory`
 
 ### Building and installing FinnTreeBank tagger
 
@@ -42,4 +42,4 @@ FinnPos includes training data for a statistical tagger and lemmatizer for Finni
 
 Download `morphology.omor.hfst.gz` from the release page, extract the gz archive and place the binary `morphology.omor.hfst` in directory `FinnPos/share/finnpos/omorfi/`
 
-The run `make`, `make ftb-omorfi-tagger` and finally `sudo make install`. If you do not want to install in the default install directory `/usr/local/`, use the `-e path_to_directory` option with `sudo make install`.
+The run `make`, `make ftb-omorfi-tagger` and finally `sudo make install`. If you do not want to install in the default install directory `/usr/local/`, use the `-e INSTALL_DIR=path_to_directory` option with `sudo make install`.

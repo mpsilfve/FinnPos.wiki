@@ -16,7 +16,7 @@ Formally, all fields have to be non-empty. The underscore (`_`) can be used to d
 
 When using a file as training or development file for `finnpos-train`, the lemma and label fields my contain exactly one value each.
 
-If the label field is non-empty in the input for `finnpos-label`, the tagger will disambiguate between the candidate provided.
+If the label field is non-empty in the input for `finnpos-label`, the tagger will disambiguate between the candidates provided.
 
 Both input files for [`finnpos-eval`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–eval) need to have unique lemmas and labels for each word.
 

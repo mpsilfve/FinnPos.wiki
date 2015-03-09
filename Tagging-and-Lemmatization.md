@@ -19,3 +19,7 @@ Pipe the input through the same feature extraction script you used to process th
 <pre>$ cat tokenized_input | finnpos-ratna-feats.py freqent_word | finnpos-label model_file > tagged_input</pre>
 
 The tagged text will be in [FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats) 
+
+### Tagging with a morphological analyzer
+
+The script `ftb-label` uses a morphological analyzer. You can modify it to utilize a custom analyzer instead. The script is located in `FinnPos/bin/`.

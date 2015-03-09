@@ -1,6 +1,6 @@
 ### Experiments for the 2015 Language Resources and Evaluation article
 
-For information on obtaining source code, see [Build and install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install). After you have a clone of the repository, revert to a revision which is guaranteed to reproduce the results of our experiments
+For information on obtaining the FinnPos source code, see [Build and install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install). After you have a clone of the repository, revert to a revision which is guaranteed to reproduce the results of our experiments
 
 `git reset --hard 9bf855879a5b1aa66eef08c105bc290f7d17947a`
 

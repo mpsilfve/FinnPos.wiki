@@ -1,6 +1,6 @@
 ### Description
 
-The utilities [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–train) and [`finnpos-label`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–label) read and write input sentences in a five column tabulator separated format where each row corresponds to one word and the columns denote
+The utilities [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–train) and [`finnpos-label`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–label) read and write input sentences in a five column tabulator separated format, where each row corresponds to one word and the columns denote
 
 1. Word form (e.g. `Dogs`).
 1. Features separated by spaces (e.g. `WORD=dogs PREV_WORD=the`).

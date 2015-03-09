@@ -1,4 +1,5 @@
-### Experiments for the 2015 Language Resources and Evaluation article
+### FinnPos: An Open-Source Morphological Tagging and Lemmatization Toolkit for Finnish, Language Resouces and Evaluation, 2015.
+
 
 For information on obtaining the FinnPos source code, see [Build and install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install). After you have a clone of the repository, revert to a revision which is guaranteed to reproduce the results of our experiments
 

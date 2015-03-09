@@ -13,7 +13,7 @@ meows  meow   VBZ
 .      .      .
 </pre>
 
-In addition to the training and development data files, you need a list of frequent word forms in the training data. The defition of "frequent" could be e.g. all word forms occurring at least 10 times. The default feature extraction script [`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py) only extracts orthographic features such as word suffixes and capitalization information for rare words.
+In addition to the training and development data files, you need a list of frequent word forms in the training data. The defition of "frequent" could be e.g. all word forms occurring at least 10 times. The default feature extraction script `finnpos-ratna-feats.py` only extracts orthographic features such as word suffixes and capitalization information for rare words.
 
 Once you have your list of frequent word forms, the training and development data can be piped through `finnpos-ratna-feats.py` to extract features. Of course, you may also use a custom made feature extraction script (see [`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py) for details).
 

@@ -25,7 +25,7 @@ Once you write a configuration file, you can now use [`finnpos-train`](https://g
 
 ### Adding custom features
 
-Sometimes it may be a good idea to supplement `finnpos-ratna-feats.py` with additional features. For example when using a morphological analyzer, you might want to add morphological analyses as features. 
+Sometimes it may be a good idea to supplement the feature set of `finnpos-ratna-feats.py` with additional features. For example when using a morphological analyzer, you might want to add morphological analyses as features. 
 
 You can add custom features before `finnpos-ratna-feats.py`. Your training file needs to conform to the [FinnPos five column data format](https://github.com/mpsilfve/FinnPos/wiki/Data-format). For example
 

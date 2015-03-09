@@ -8,7 +8,7 @@ The utilities [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/finnpos
 1. Label (e.g. `NNS`).
 1. Annotations (arbitrary text not containing tabulators).
 
-None of the fields can contain tabs. Otherwise, _any utf-8 characters are allowed_.
+None of the fields can contain tabs. The file should be <b>utf-8</b> encoded.
 
 Consequtive sentences are separated by one or more empty lines.
 

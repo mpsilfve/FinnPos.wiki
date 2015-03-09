@@ -4,7 +4,9 @@ Welcome to the FinnPos wiki!
 
 FinnPos is an open-source statistical morphological tagging and lemmatization toolkit for Finnish and other morphologically rich languages. It is based on the CRF framework.
 
-FinnPos can be used both with and without a morphological analyzer. The FinnPos source includes training data for `ftb-label` which is a morphological tagger and lemmatizer for Finnish utilizing the Finnish open-source morphological analyzer [OMorFi](https://code.google.com/p/omorfi/). `ftb-label` is trained using the [FinnTreeBank 1 corpus](http://www.ling.helsinki.fi/kieliteknologia/tutkimus/treebank/index.shtml). For information on building and using `ftb-label`, see [FinnTreeBank tagger](https://github.com/mpsilfve/FinnPos/wiki/FinnTreeBank-tagger).
+The FinnPos toolkit includes a high accuracy tagger for Finnish, `ftb-label`. It is trained on
+the [FinnTreeBank 1 corpus](http://www.ling.helsinki.fi/kieliteknologia/tutkimus/treebank/index.shtml)
+ and uses the Finnish open-source morphological analyzer [OMorFi](https://code.google.com/p/omorfi/). For information on building and using `ftb-label`, see [FinnTreeBank tagger](https://github.com/mpsilfve/FinnPos/wiki/FinnTreeBank-tagger).
 
 For advice on installation and system requirements, see [Build and Install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install).
 
@@ -19,3 +21,5 @@ FinnPos includes the following utilities:
 [`finnpos-eval`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–eval) -- A utility for comparing a gold standard and tagged corpus (see [Tagging and lemmatization](https://github.com/mpsilfve/FinnPos/wiki/Tagging-and-Lemmatization)).
 
 [`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py) -- A feature extraction script which extracts a pre-defined set of features (see [Feature extraction](https://github.com/mpsilfve/FinnPos/wiki/Feature-extraction)).
+
+[`ftb-label`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–label) -- A tagger and lemmatizer for Finnish.

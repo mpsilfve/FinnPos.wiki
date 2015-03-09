@@ -4,7 +4,7 @@ FinnPos extracts so called unstructured features such as word forms, word suffix
 
 Users are free to define their own unstructured features or use a pre-defined feature set. The predefined features are extracted using a Python 3 script [`finnpos-ratna-feat.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py). You can pipe text through the utility and it will write the output in the FinnPos [five column data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats).
 
-If you want to define a custom feature extraction script, it may be a good to make your own copy of `finnpos-ratna-feats.py` and modify it. The script is located in `FinnPos/bin/`.
+If you want to define a custom feature extraction script, it may be a good idea to make your own copy of `finnpos-ratna-feats.py` and modify it. The script is located in `FinnPos/bin/`.
 
 The output of all feature extractors should conform to [the FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats). 
 

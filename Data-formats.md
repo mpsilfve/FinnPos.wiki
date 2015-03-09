@@ -33,7 +33,7 @@ Both input files for [`finnpos-eval`](https://github.com/mpsilfve/FinnPos/wiki/f
 
 ### Examples
 
-An example of a training file with unique lemma and label for each word:
+An example of a training data file with unique lemma and label for each word:
 
 <pre>
 The    WORD=The LC_WORD=the       the  DT    _
@@ -46,7 +46,7 @@ cat    WORD=cat LC_WORD=cat       cat  NN    _
 meows  WORD=meows LC_WORD=meows   meow VBZ   _
 .      WORD=. LC_WORD=.           .    .     _</pre>
 
-An example of a test file:
+An example of a test data file:
 
 <pre>
 The    WORD=The LC_WORD=the       _    _    _

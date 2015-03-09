@@ -1,6 +1,6 @@
 ### Training a tagger
 
-You can start with development and training data in a format where each line contains a word form, lemma and label separated by tabs and consequtive sentences are separated by newlines. E.g.
+In order to train a tagger, you need annotated training and development data. You can start with development and training data in a format where each line contains a word form, lemma and label separated by tabs and consequtive sentences are separated by newlines. E.g.
 <pre>
 The    the    DT
 dog    dog    NN

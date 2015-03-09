@@ -32,7 +32,7 @@ By default, FinnPos utilities are installed in `/usr/local/bin` and FinnPos mode
 
 `sudo make install`
 
-in the directory `FinnPos`. If you would rather install under another directory, instead of `/usr/local`, install by running 
+in the directory `FinnPos`. If you would rather install under another directory, run 
 
 `sudo make install -e path_to_directory`
 

@@ -22,7 +22,7 @@ Both input files for [`finnpos-eval`](https://github.com/mpsilfve/FinnPos/wiki/f
 
 ### Example
 
-An example of a file with unique lemma and label for each word
+An example of a training file with unique lemma and label for each word:
 
 <pre>
 The    WORD=The LC_WORD=the       the  DT    _
@@ -34,3 +34,31 @@ The    WORD=The LC_WORD=the       the  DT    _
 cat    WORD=cat LC_WORD=cat       cat  NN    _
 meows  WORD=meows LC_WORD=meows   meow VBZ   _
 .      WORD=. LC_WORD=.           .    .     _</pre>
+
+An example of a test file:
+
+<pre>
+The    WORD=The LC_WORD=the       _    _    _
+dog    WORD=dog LC_WORD=dog       _    _    _
+barks  WORD=barks LC_WORD=barks   _    _    _
+.      WORD=. LC_WORD=.           _    _    _
+
+The    WORD=The LC_WORD=the       _    _    _
+cat    WORD=cat LC_WORD=cat       _    _    _
+meows  WORD=meows LC_WORD=meows   _    _    _
+.      WORD=. LC_WORD=.           _    _    _</pre>
+
+An example of a test data file with label candidates:
+
+<pre>
+The    WORD=The LC_WORD=the       _  DT       _
+dog    WORD=dog LC_WORD=dog       _  NN VBN   _
+barks  WORD=barks LC_WORD=barks   _  VBZ NNS  _
+.      WORD=. LC_WORD=.           _  .        _
+
+The    WORD=The LC_WORD=the       _  DT        _
+cat    WORD=cat LC_WORD=cat       _  NN        _
+meows  WORD=meows LC_WORD=meows   _  VBZ NNS   _
+.      WORD=. LC_WORD=.           _  .         _</pre>
+
+Each word will receive one of its label candidates.

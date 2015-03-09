@@ -22,4 +22,26 @@ The tagged text will be in [FinnPos data format](https://github.com/mpsilfve/Fin
 
 ### Tagging with a morphological analyzer
 
+You can use a morphological tagger for diambiguation, that is, the tagger will choose the correct analysis from a set of analyses returned by a morphological analyzer for each word. You can also use a morphological analyzer as a soft constrain. In this case the morphological labels given by the analyzer are used as features. If your analyzer is good, you should probably use voth soft and hard constraints.
+
+Apply your morphological analyzer before feature extraction. Start with input data
+
+<pre>
+A
+dog
+barks
+.
+</pre>
+
+Add labels from a morphological analyzer. You can add them both as label alternatives and features (morphological labels will only be useful as _features_ if the training data also contained label features):
+
+<pre>
+A      FEAT:DT            _   DT       _
+dog    FEAT:NN FEAT:VBN   _   NN VBN   _
+barks  FEAT:NNS FEAT:VBZ  _   NNS VBZ  _
+.      FEAT:.             _   .        _
+</pre>
+
+Pipe the result through your feature extraction script and then through `finnpos-label`.
+
 The script `ftb-label` uses a morphological analyzer. You can modify it to utilize a custom analyzer instead. The script is located in `FinnPos/bin/`.

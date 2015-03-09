@@ -6,7 +6,7 @@ For information on obtaining source code, see [Build and install](https://github
 
 You should then run the following commands in the directory `FinnPos`:
 
-`$ make`
-`$ make lre-experiments`
+<pre>$ make
+$ make lre-experiments</pre>
 
 The command `make lre-experiments` should run in about half an hour. Its output is the file `lre-experiments.log` which gives tagging accuracies of the various models used in the article as well as training and tagging times.

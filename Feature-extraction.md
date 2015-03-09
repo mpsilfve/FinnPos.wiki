@@ -61,3 +61,21 @@ cat    WORD=cat LC_WORD=cat      cat   NN    _
 meows  WORD=meows LC_WORD=meows  meow  VBZ   _
 .      WORD=. LC_WORD=.          .     .     _
 </pre>
+
+### Adding custom features
+
+Sometimes it may be a good idea to supplement the feature set of `finnpos-ratna-feats.py` with additional features. For example when using a morphological analyzer, you might want to add morphological analyses as features. 
+
+You can add custom features before `finnpos-ratna-feats.py`. Your training file needs to conform to the [FinnPos five column data format](https://github.com/mpsilfve/FinnPos/wiki/Data-format). For example
+
+<pre>
+The    _              the    DT      _
+dog    IS_ANIMAL      dog    NN      _
+barks  ANIMAL_SOUND   bark   VBZ     _
+.      _              .      .       _
+
+The    _              the    DT      _
+cat    IS_ANIMAL      cat    NN      _
+meows  ANIMAL_SOUND   meow   VBZ     _
+.      _              .      .       _
+</pre>

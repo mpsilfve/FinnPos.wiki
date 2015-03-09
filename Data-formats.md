@@ -51,14 +51,14 @@ meows  WORD=meows LC_WORD=meows   _    _    _
 An example of a test data file with label candidates:
 
 <pre>
-The    WORD=The LC_WORD=the       _  DT       _
-dog    WORD=dog LC_WORD=dog       _  NN VBN   _
-barks  WORD=barks LC_WORD=barks   _  VBZ NNS  _
-.      WORD=. LC_WORD=.           _  .        _
+The    WORD=The LC_WORD=the LABEL:DT                 _  DT       _
+dog    WORD=dog LC_WORD=dog LABEL:NN LABEL:VBN       _  NN VBN   _
+barks  WORD=barks LC_WORD=barks LABEL:VBZ LABEL:NNS  _  VBZ NNS  _
+.      WORD=. LC_WORD=. LABEL:.                      _  .        _
 
-The    WORD=The LC_WORD=the       _  DT        _
-cat    WORD=cat LC_WORD=cat       _  NN        _
-meows  WORD=meows LC_WORD=meows   _  VBZ NNS   _
-.      WORD=. LC_WORD=.           _  .         _</pre>
+The    WORD=The LC_WORD=the LABEL:DT                 _  DT        _
+cat    WORD=cat LC_WORD=cat LABEL:NN                 _  NN        _
+meows  WORD=meows LC_WORD=meows LABEL:VBZ LABEL:NNS  _  VBZ NNS   _
+.      WORD=. LC_WORD=. LABEL:.                      _  .         _</pre>
 
-Each word will receive one of its label candidates.
+Each word will receive one of its label candidates. This file additionally uses morphological labels as features.

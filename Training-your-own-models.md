@@ -19,6 +19,6 @@ Once you have your list of frequent word forms, the training and development dat
 
 <pre>$ cat training_data | finnpos-ratna-feats.py frequent_word_list > training_feats</pre>
 
-Once you write a configuration file, you can now use [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–train) to train a model.
+Once you write a configuration file, you can use [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–train) to train a model.
 
 <pre>$ finnpos-train config_file training_feats development_feats your_tagger_file</pre>

@@ -38,7 +38,7 @@ in the directory `FinnPos`. If you would rather install under another directory,
 
 ### Building and installing FinnTreeBank tagger
 
-FinnPos includes training data for a statistical tagger and lemmatizer for Finnish called FinnTreeBank tagger. FinnTreeBank tagger requires the OMorFi morphological analyzer. You can get the morphological analyzer as an [HFST](hfst.sf.net) transducer from the [Release page](https://github.com/mpsilfve/FinnPos/releases). 
+FinnPos includes training data for a statistical tagger and lemmatizer for Finnish called FinnTreeBank tagger. FinnTreeBank tagger requires the OMorFi morphological analyzer. You can get the morphological analyzer as an [HFST](hfst.sf.net) transducer from the [FinnPos release page](https://github.com/mpsilfve/FinnPos/releases). 
 
 Download `morphology.omor.hfst.gz` from the release page, extract the gz archive and place the binary `morphology.omor.hfst` in directory `FinnPos/share/finnpos/omorfi/`
 

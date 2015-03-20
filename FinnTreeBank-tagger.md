@@ -2,7 +2,7 @@ FinnTreeBank tagger is a high accuracy morphological tagger and lemmatizer for F
 
 See [Build and install](https://github.com/mpsilfve/FinnPos/wiki/build-and-install) for instruction on installation.
 
-The input format is one word pre line where sentences are separated by newlines. For example
+The input format is one word/line where sentences are separated by newlines. For example
 
 <pre>
 Koira

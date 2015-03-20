@@ -10,9 +10,9 @@ Train your own morphological taggers and lemmatizers.
 
 `config_file` - Used to control the properties of the tagger. Its format is specified below.
 
-`train_file` - Used to extract features and estimate parameters.
+`train_file` - Training file. Used estimate parameters.
 
-`dev_file` - Used for early stopping of the training procedure. 
+`dev_file` - Development file. Used for early stopping and estimation of other hyper-parameters. 
 
 The training file and development file need to conform the the [FinnPos data format](https://github.com/mpsilfve/FinnPos/wiki/Data-formats) and you need to do feature extractin before training. If you do not want to write your own feature extraction script, you can use [`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py).
 

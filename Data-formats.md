@@ -25,7 +25,7 @@ meows  WORD=meows LC_WORD=meows   meow VBZ   _
 
 Formally, all fields have to be non-empty. The underscore (`_`) can be used to denote a field with empty value.
 
-When using a file as training or development file for `finnpos-train`, the lemma and label fields have to contain exactly one value each.
+When using a file as training or development file for `finnpos-train`, the lemma and label fields have to contain exactly one value each (i.e. they canot contain spaces and they cannot be `_`).
 
 If the label field is non-empty in the input for `finnpos-label`, the tagger will disambiguate between the candidates provided.
 

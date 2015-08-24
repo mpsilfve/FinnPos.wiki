@@ -3,7 +3,7 @@
 
 For information on obtaining the FinnPos source code, see [Build and install](https://github.com/mpsilfve/FinnPos/wiki/Build-and-Install). After you have a clone of the repository, revert to a revision which is guaranteed to reproduce the results of our experiments
 
-`git reset --hard 681e7a1bc26bddd5855f3208c12e4767ceb908a2`
+`git reset --hard 70b866eeba6b53a517264490a5cb454a67b06e85`
 
 You should then run the following commands in the directory `FinnPos`:
 

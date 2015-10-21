@@ -36,6 +36,7 @@ Valid attributes and their possible values:
 * `max_useless_passes`. Determined the maximal number of passes over the training data that do not improve the tagging accuracy for the development data. Used in early stopping of tagger and lemmatizer estimation. Default `3`.
 * `guess_mass`. A generative label guesser is used to prune the label candidates considered for each word during training. `guess_mass` is a float in range (0, 1.0) which detemines the mass preserved by the guesser for each word. Default `0.99`.  
 * `beam_mass`. FinnPos uses an adaptive beam to prune search histories during beam search. This parameter determines the probability mass of the beam. Value in the range (0, 1.0). Default `0.99`.
+* `beam`. Use a fixed beam width instead of an adaptive beam. The value should be a positive integer.
 * `use_label_dictionary`. Whether to limit the labels of a word to the labels seen in the training data. Not relevant during training.
 * `guess_count_limit`. A hard limit on the number of label guesses a word can receive. This speeds up tagging but accuracy may degrade slightly.
 * `regularization`. Unimplemented.

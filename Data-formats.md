@@ -5,7 +5,7 @@ The utilities [`finnpos-train`](https://github.com/mpsilfve/FinnPos/wiki/finnpos
 1. Word form (e.g. `Dogs`).
 1. Features separated by spaces (e.g. `WORD=dogs PREV_WORD=the`).
 1. lemma (e.g. `dog`).
-1. Label (e.g. `NNS`).
+1. Label (e.g. `NNS`, `Noun|Plural`).
 1. Annotations (arbitrary text not containing tabulators).
 
 The file should be in <b>utf-8</b> encoding and none of the fields may include tabs. Consecutive sentences are separated by one or more empty lines. 
@@ -31,7 +31,20 @@ If the label field is non-empty in the input for `finnpos-label`, the tagger wil
 
 Both input files for [`finnpos-eval`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–eval) need to have unique lemmas and labels for each word.
 
-### Examples
+Sub-labels of complex labels should be separated using `|`. Example:
+
+<pre>
+The    WORD=The LC_WORD=the       the  Det    _
+dog    WORD=dog LC_WORD=dog       dog  Noun|Singular    _
+barks  WORD=barks LC_WORD=barks   bark Verb|Pres|3|Singular   _
+.      WORD=. LC_WORD=.           .    .     _
+
+The    WORD=The LC_WORD=the       the  Det    _
+cat    WORD=cat LC_WORD=cat       cat  Noun|Singular    _
+meows  WORD=meows LC_WORD=meows   meow Verb|Pres|3|Singular   _
+.      WORD=. LC_WORD=.           .    .     _</pre>
+
+### More examples
 
 An example of a training data file with unique lemma and label for each word:
 

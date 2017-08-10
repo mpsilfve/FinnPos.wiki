@@ -42,4 +42,4 @@ FinnPos includes training data for a statistical tagger and lemmatizer for Finni
 
 Download `morphology.omor.hfst.gz` from the release page, extract the gz archive and place the binary `morphology.omor.hfst` in directory `FinnPos/share/finnpos/omorfi/`
 
-The run `make`, `make ftb-omorfi-tagger` and finally `sudo make install`. If you do not want to install in the default install directory `/usr/local/`, use the `-e INSTALL_DIR=path_to_directory` option with `sudo make install`.
+The run `make`, `make ftb-omorfi-tagger` and finally `sudo make install` and `sudo make install-models`. If you do not want to install in the default install directory `/usr/local/`, use the `-e INSTALL_DIR=path_to_directory` option with `sudo make install`.

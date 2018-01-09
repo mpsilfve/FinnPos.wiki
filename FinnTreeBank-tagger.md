@@ -26,6 +26,6 @@ Leijat	_	leija	[POS=NOUN]|[NUM=PL]|[CASE=NOM]	_
 Helsingin	_	helsinki|helsing	[POS=NOUN]|[PROPER=PROPER]|[NUM=SG]|[CASE=GEN]	_
 yllä	_	yllä	[POS=ADVERB]	_
 .	_	.	[POS=PUNCTUATION]	_
-<\pre>
+</pre>
 
-This will give you both alternative lemmas separated by a `|`
+This will give you both alternative lemmas separated by a `|`.

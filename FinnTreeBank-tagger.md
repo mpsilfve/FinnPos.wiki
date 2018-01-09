@@ -18,3 +18,14 @@ You can label sentences thus:
 
 <pre>cat input | ftb-label > output</pre>
 
+Sometimes OMorFi will return two lemmas corresponding to the same analysis. For example, "Helsingin" can be analyzed both as the singular genitive form of the proper noun "Helsinki" and the proper noun "Helsing". If you want all alternative lemmas, you can use the option `--all-lemmas`. For example
+
+<pre>
+$ echo "Leijat Helsingin yllä ." | tr ' ' '\n' | ftb-label --all-lemmas
+Leijat	_	leija	[POS=NOUN]|[NUM=PL]|[CASE=NOM]	_
+Helsingin	_	helsinki|helsing	[POS=NOUN]|[PROPER=PROPER]|[NUM=SG]|[CASE=GEN]	_
+yllä	_	yllä	[POS=ADVERB]	_
+.	_	.	[POS=PUNCTUATION]	_
+<\pre>
+
+This will give you both alternative lemmas separated by a `|`

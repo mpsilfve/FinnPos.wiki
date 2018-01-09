@@ -22,4 +22,4 @@ FinnPos includes the following utilities:
 
 [`finnpos-ratna-feats.py`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–ratna–feats.py) -- A feature extraction script which extracts a pre-defined set of features (see [Feature extraction](https://github.com/mpsilfve/FinnPos/wiki/Feature-extraction)).
 
-[`ftb-label`](https://github.com/mpsilfve/FinnPos/wiki/finnpos–label) -- A tagger and lemmatizer for Finnish.
+[`ftb-label`](https://github.com/mpsilfve/FinnPos/wiki/FinnTreeBank-tagger) -- A tagger and lemmatizer for Finnish.

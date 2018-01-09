@@ -28,4 +28,4 @@ yllä	_	yllä	[POS=ADVERB]	_
 .	_	.	[POS=PUNCTUATION]	_
 </pre>
 
-This will give you both alternative lemmas separated by a `|`.
+This will give you both alternative lemmas separated by a `|`: `helsinki|helsing`.
